@@ -25,9 +25,9 @@ Many tutoring bots jump straight to explanations or final answers. That short-ci
 5. Validate locally:
 
    ```bash
-   python scripts/validate_repo.py
-   python scripts/validate_schemas.py
-   python skills/learning-diagnostic/scripts/validate_skill.py
+   python3 scripts/validate_repo.py
+   python3 scripts/validate_schemas.py
+   python3 skills/learning-diagnostic/scripts/validate_skill.py
    ```
 
 ## Repository layout

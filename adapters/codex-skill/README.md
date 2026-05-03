@@ -24,7 +24,7 @@ Repository-wide autopilot behavior should read `AGENTS.md` for non-negotiables (
 ## Local validation
 
 ```bash
-python skills/learning-diagnostic/scripts/validate_skill.py
+python3 skills/learning-diagnostic/scripts/validate_skill.py
 ```
 
 Keep platform-specific prompt trims in this adapter doc, not inside the canonical `references/` files.
