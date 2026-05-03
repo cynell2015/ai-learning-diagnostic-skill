@@ -1,0 +1,33 @@
+flowchart TD
+    A[Start Diagnosis] --> B[Confirm Learning Boundary]
+    B --> C[Free Recall]
+    C --> D[Reflective Listening]
+    D --> E[Extract Concepts, Methods, Errors, Pressure Signals]
+    E --> F[Build Temporary Knowledge Map]
+    F --> G[Compare with Standard Framework]
+    G --> H[Create Unverified Gap List]
+    H --> I[Guided Verification Questions]
+    I --> J{Need Task-Based Evidence?}
+
+    J -- No --> K[Update Learner Profile]
+    J -- Yes --> L[Select Diagnostic Question]
+    L --> M[Learner Attempts]
+    M --> N{Learner Stuck?}
+
+    N -- No --> O[Ask to Explain Reasoning]
+    N -- Yes --> P[Apply Hint Ladder]
+
+    P --> P0[H0 Restate Problem]
+    P0 --> P1[H1 Identify Concept]
+    P1 --> P2[H2 Locate Key Condition]
+    P2 --> P3[H3 Suggest First Step]
+    P3 --> P4[H4 Partial Structure]
+    P4 --> P5[H5 Full Explanation]
+    P5 --> P6[H6 Learner Restates Method]
+
+    O --> R[Record Evidence]
+    P6 --> R
+    R --> K
+    K --> S[Generate Report]
+    S --> T[Recommend Next Step]
+    T --> U[Next Diagnosis or Practice Loop]

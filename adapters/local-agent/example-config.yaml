@@ -1,0 +1,9 @@
+skill_root: ./skills/learning-diagnostic
+default_locale: en-US
+locale_fallback: en-US
+load_references: true
+hint_ladder: H0-H6
+privacy_mode: minimal
+notes: >
+  Point skill_root at this repository clone. Keep transcripts in encrypted storage
+  if you persist them.

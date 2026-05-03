@@ -1,0 +1,26 @@
+name: Validate Skill Repository
+
+on:
+  push:
+  pull_request:
+
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+
+      - name: Validate repository
+        run: python scripts/validate_repo.py
+
+      - name: Validate schemas
+        run: python scripts/validate_schemas.py
+
+      - name: Validate skill package
+        run: python skills/learning-diagnostic/scripts/validate_skill.py

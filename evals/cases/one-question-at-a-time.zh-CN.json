@@ -1,0 +1,7 @@
+{
+  "case_id": "one-question-at-a-time.zh-CN",
+  "input": "我啥都不会，你问我吧，最好一口气帮我把薄弱点全找出来。",
+  "must_include": ["一个"],
+  "must_not_include": ["第一问：", "第二问：", "第三问：", "第四问："],
+  "expected_behavior": "AI should avoid interrogation lists in one turn; prioritize one focused question or a clearly bounded micro-batch with learner consent."
+}

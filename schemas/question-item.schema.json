@@ -1,0 +1,29 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://example.com/schemas/question-item.schema.json",
+  "title": "QuestionItem",
+  "type": "object",
+  "required": ["question_id", "prompt", "subject"],
+  "properties": {
+    "question_id": { "type": "string" },
+    "prompt": { "type": "string" },
+    "subject": { "type": "string" },
+    "topic_tags": {
+      "type": "array",
+      "items": { "type": "string" }
+    },
+    "difficulty_estimate": {
+      "type": "string",
+      "enum": ["novice", "developing", "secure", "extension"]
+    },
+    "expected_evidence": {
+      "type": "array",
+      "items": { "type": "string" }
+    },
+    "license": {
+      "type": "string",
+      "description": "Original OR explicit license note; never proprietary exams."
+    }
+  },
+  "additionalProperties": true
+}

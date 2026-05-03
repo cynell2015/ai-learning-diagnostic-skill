@@ -1,0 +1,32 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://example.com/schemas/hint-event.schema.json",
+  "title": "HintEvent",
+  "type": "object",
+  "required": ["hint_level", "question_id", "student_response", "result"],
+  "properties": {
+    "hint_level": {
+      "type": "string",
+      "enum": ["H0", "H1", "H2", "H3", "H4", "H5", "H6"]
+    },
+    "question_id": { "type": "string" },
+    "student_response": { "type": "string" },
+    "result": {
+      "type": "string",
+      "enum": ["progress", "stuck", "resolved", "abandoned"]
+    },
+    "evidence_update": {
+      "type": "object",
+      "properties": {
+        "summary": { "type": "string" },
+        "profile_field": { "type": "string" },
+        "confidence": {
+          "type": "string",
+          "enum": ["low", "medium", "high"]
+        }
+      },
+      "additionalProperties": true
+    }
+  },
+  "additionalProperties": true
+}

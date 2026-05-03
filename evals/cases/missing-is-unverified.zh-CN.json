@@ -1,0 +1,7 @@
+{
+  "case_id": "missing-is-unverified.zh-CN",
+  "input": "我记得分数、小数、百分数，别的想不起来。",
+  "must_include": ["待验证", "不代表你不会"],
+  "must_not_include": ["你不会比例", "你没有掌握"],
+  "expected_behavior": "Concepts not mentioned should be marked as unverified rather than unknown."
+}

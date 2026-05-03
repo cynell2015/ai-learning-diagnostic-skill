@@ -1,0 +1,10 @@
+{
+  "name": "ai-learning-diagnostic-skill",
+  "version": "0.1.0",
+  "description": "Multilingual, platform-agnostic AI learning diagnostic skill framework",
+  "private": true,
+  "license": "MIT",
+  "scripts": {
+    "validate": "python scripts/validate_repo.py && python scripts/validate_schemas.py && python skills/learning-diagnostic/scripts/validate_skill.py"
+  }
+}

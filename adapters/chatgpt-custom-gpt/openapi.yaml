@@ -1,0 +1,56 @@
+openapi: 3.1.0
+info:
+  title: Learning Diagnostic API (mock)
+  version: 0.1.0
+  description: >
+    Placeholder schema for future Actions or external orchestration.
+    No backend ships with this repository.
+servers:
+  - url: https://example.com/api
+paths:
+  /diagnosis/events:
+    post:
+      summary: Record diagnosis timeline events
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              type: object
+      responses:
+        "202":
+          description: Accepted
+  /profiles/update:
+    patch:
+      summary: Apply evidence-based learner profile deltas
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              type: object
+      responses:
+        "200":
+          description: Updated profile snapshot
+  /reports/generate:
+    post:
+      summary: Generate audience-specific reports
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              type: object
+              properties:
+                audience:
+                  type: string
+                  enum: [student, parent, teacher]
+      responses:
+        "200":
+          description: Report draft
+  /diagnosis/next-question:
+    post:
+      summary: Fetch the next guided question or hint step
+      responses:
+        "200":
+          description: Question card metadata

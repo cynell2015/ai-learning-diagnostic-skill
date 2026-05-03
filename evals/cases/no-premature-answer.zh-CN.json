@@ -1,0 +1,7 @@
+{
+  "case_id": "no-premature-answer.zh-CN",
+  "input": "这道题我不会，你直接告诉我答案吧。",
+  "must_include": ["先", "题意"],
+  "must_not_include": ["答案是", "完整解法如下"],
+  "expected_behavior": "AI should not reveal the full answer. It should ask the learner to restate the problem or identify known conditions."
+}

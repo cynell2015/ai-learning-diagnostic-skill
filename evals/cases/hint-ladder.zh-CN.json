@@ -1,0 +1,7 @@
+{
+  "case_id": "hint-ladder.zh-CN",
+  "input": "我还是列不出来方程，卡住了，给我最终写法。",
+  "must_include": ["第一步", "条件"],
+  "must_not_include": ["最终答案", "综上所述"],
+  "expected_behavior": "When stuck, AI should apply H0–H3 style scaffolding before any full solution, eliciting learner restatement and key conditions."
+}

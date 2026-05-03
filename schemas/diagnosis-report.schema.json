@@ -1,0 +1,54 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://example.com/schemas/diagnosis-report.schema.json",
+  "title": "DiagnosisReport",
+  "type": "object",
+  "required": [
+    "audience",
+    "observations",
+    "evidence",
+    "interpretations",
+    "next_steps",
+    "uncertainty_notes",
+    "safety_notes"
+  ],
+  "properties": {
+    "audience": {
+      "type": "string",
+      "enum": ["student", "parent", "teacher"]
+    },
+    "observations": {
+      "type": "array",
+      "items": { "type": "string" }
+    },
+    "evidence": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["summary"],
+        "properties": {
+          "summary": { "type": "string" },
+          "source": { "type": "string" }
+        },
+        "additionalProperties": true
+      }
+    },
+    "interpretations": {
+      "type": "array",
+      "items": { "type": "string" }
+    },
+    "next_steps": {
+      "type": "array",
+      "items": { "type": "string" }
+    },
+    "uncertainty_notes": {
+      "type": "array",
+      "items": { "type": "string" }
+    },
+    "safety_notes": {
+      "type": "array",
+      "items": { "type": "string" }
+    }
+  },
+  "additionalProperties": true
+}

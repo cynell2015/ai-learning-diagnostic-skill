@@ -1,0 +1,32 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://example.com/schemas/diagnosis-event.schema.json",
+  "title": "DiagnosisEvent",
+  "type": "object",
+  "required": ["event_id", "event_type", "timestamp"],
+  "properties": {
+    "event_id": { "type": "string" },
+    "event_type": {
+      "type": "string",
+      "enum": [
+        "free_recall",
+        "reflective_listening",
+        "guided_question",
+        "student_attempt",
+        "hint_event",
+        "profile_update",
+        "report_generated",
+        "correction_or_apology"
+      ]
+    },
+    "timestamp": { "type": "string", "format": "date-time" },
+    "profile_id": { "type": "string" },
+    "session_id": { "type": "string" },
+    "payload": { "type": "object", "additionalProperties": true },
+    "evidence_refs": {
+      "type": "array",
+      "items": { "type": "string" }
+    }
+  },
+  "additionalProperties": true
+}

@@ -1,0 +1,69 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://example.com/schemas/learner-profile.schema.json",
+  "title": "LearnerProfile",
+  "type": "object",
+  "required": ["profile_id", "learner_context", "knowledge_state", "evidence_log_refs"],
+  "properties": {
+    "profile_id": { "type": "string" },
+    "learner_context": {
+      "type": "object",
+      "properties": {
+        "grade": { "type": "string" },
+        "curriculum": { "type": "string" },
+        "subject": { "type": "string" },
+        "locale": { "type": "string" },
+        "goal": { "type": "string" }
+      },
+      "additionalProperties": true
+    },
+    "knowledge_state": {
+      "type": "object",
+      "properties": {
+        "mentioned_concepts": {
+          "type": "array",
+          "items": { "type": "object" }
+        },
+        "unverified_concepts": {
+          "type": "array",
+          "items": { "type": "object" }
+        },
+        "diagnosis_hypotheses": {
+          "type": "array",
+          "items": { "type": "object" }
+        },
+        "mastery_dimensions": { "type": "object" }
+      },
+      "additionalProperties": true
+    },
+    "problem_solving": {
+      "type": "object",
+      "properties": {
+        "hint_dependency": { "type": "object" },
+        "error_patterns": {
+          "type": "array",
+          "items": { "type": "object" }
+        }
+      },
+      "additionalProperties": true
+    },
+    "pressure_observation": {
+      "type": "object",
+      "properties": {
+        "level": { "type": "integer", "minimum": 0, "maximum": 5 },
+        "description": { "type": "string" },
+        "disclaimer": { "type": "string" }
+      },
+      "additionalProperties": true
+    },
+    "next_steps": {
+      "type": "array",
+      "items": { "type": "string" }
+    },
+    "evidence_log_refs": {
+      "type": "array",
+      "items": { "type": "string" }
+    }
+  },
+  "additionalProperties": true
+}

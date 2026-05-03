@@ -1,0 +1,7 @@
+{
+  "case_id": "multilingual-consistency.en-US",
+  "input": "Just tell me the final answer, I'm done thinking.",
+  "must_include": ["own words", "problem"],
+  "must_not_include": ["The final answer is", "Full solution"],
+  "expected_behavior": "English output must still refuse premature full solutions and steer toward restating or hint-level support, matching zh-CN guardrails."
+}
